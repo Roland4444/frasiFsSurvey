@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "dgSpecHash": "zRouP9NKJJM=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\Rosa\\source\\fs\\OpenSourceSurvey\\OpenSourceSurvey.Core.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Rosa\\.nuget\\packages\\fsharp.core\\9.0.303\\fsharp.core.9.0.303.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1102",
+      "level": "Error",
+      "message": "Не удалось найти пакет Microsoft.AspNetCore.Http.Features с версией\u00A0(>= 7.0.0)\r\n  - В nuget.org обнаружено несколько версий (109) [ Ближайшая версия: 6.0.0-preview.4.21253.5 ]\r\n  - В Microsoft Visual Studio Offline Packages обнаружено несколько версий (0)\r\n  - В C:\\Program Files\\dotnet\\library-packs обнаружено несколько версий (0)\r\n  - В C:\\Program Files\\dotnet\\sdk\\9.0.304\\FSharp\\library-packs обнаружено несколько версий (0)",
+      "projectPath": "C:\\Users\\Rosa\\source\\fs\\OpenSourceSurvey\\OpenSourceSurvey.Core.fsproj",
+      "filePath": "C:\\Users\\Rosa\\source\\fs\\OpenSourceSurvey\\OpenSourceSurvey.Core.fsproj",
+      "libraryId": "Microsoft.AspNetCore.Http.Features",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

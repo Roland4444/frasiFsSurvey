@@ -1,0 +1,6 @@
+C:\Users\Rosa\source\fs\OpenSourceSurvey\obj\Debug\net9.0\OpenSourceSurvey.fsproj.AssemblyReference.cache
+C:\Users\Rosa\source\fs\OpenSourceSurvey\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Rosa\source\fs\OpenSourceSurvey\obj\Debug\net9.0\OpenSourceSurvey.AssemblyInfoInputs.cache
+C:\Users\Rosa\source\fs\OpenSourceSurvey\obj\Debug\net9.0\OpenSourceSurvey.AssemblyInfo.fs
+C:\Users\Rosa\source\fs\OpenSourceSurvey\obj\Debug\net9.0\OpenSourceSurvey.fsproj.CoreCompileInputs.cache
+C:\Users\Rosa\source\fs\OpenSourceSurvey\obj\Debug\net9.0\OpenSourceSurvey.MvcApplicationPartsAssemblyInfo.cache
